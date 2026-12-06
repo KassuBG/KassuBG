@@ -1,6 +1,20 @@
 # Kassu Gebresellasie, Ph.D.
 
-AI engineer building agentic workflows. Physicist by training, with a Ph.D. in Computational Data Science and Engineering from North Carolina A&T State University, Greensboro, North Carolina, USA (2017), a visiting-scholar year at MIT's Laboratory for Atomistic and Molecular Mechanics, Cambridge, Massachusetts, and an M.Sc. in physics from Memorial University of Newfoundland, Canada. Founder of Orthoai in healthcare.
+I am a Computational Engineer, Quantum Physicist, and AI Research Engineer working at the intersection of Frontier Artificial Intelligence, Quantum Computing, and Computational Science. My work focuses on developing scientifically grounded, scalable, and trustworthy intelligent systems to solve complex scientific and technological challenges.
+
+My expertise spans frontier model development and evaluation, multimodal AI, large language models (LLMs), agentic AI architectures, scientific machine learning, quantum machine learning (QML), and physics-informed neural networks (PINNs). I combine mathematical rigor, first-principles physics, advanced computational methods, and modern machine learning architectures to bridge scientific research and engineering innovation.
+
+As an Advanced Generative AI Models Trainer, I have contributed to over 165 AI projects involving complex reasoning, model evaluation, adversarial testing, technical validation, and quality assurance. My work supports the development of reliable, robust, and scientifically capable frontier AI systems.
+
+My quantum computing research interests encompass quantum algorithms, hybrid quantum-classical architectures, quantum error correction, quantum information processing, noise mitigation, and quantum-enhanced machine learning. I am particularly interested in addressing qubit decoherence, entanglement degradation, quantum noise, and hardware scalability.
+
+My scientific machine learning work integrates physical laws, empirical observations, and domain-specific constraints into neural network architectures to enhance predictive accuracy, interpretability, and physical consistency. Applications include computational materials discovery, X-ray diffraction modeling, photonics, biomedical engineering, and complex physical system simulation.
+
+My broader research interests include autonomous AI agents, AI safety and alignment, post-quantum cryptography, and next-generation computational infrastructure.
+
+My mission is to bridge fundamental scientific discovery and production-grade engineering, advancing intelligent systems capable of sophisticated reasoning, autonomous discovery, and solving complex scientific problems.
+
+I welcome opportunities to contribute to frontier AI research laboratories, quantum technology companies, and interdisciplinary R&D teams shaping the future of artificial intelligence, quantum information science, and AI-driven scientific discovery.
 
 ## What I work on
 
